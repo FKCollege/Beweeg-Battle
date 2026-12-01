@@ -1,0 +1,329 @@
+[
+  {
+    "id": 1,
+    "name": "Stopdans",
+    "category": "1-2",
+    "steps": [
+      "Zet muziek aan",
+      "De kinderen gaan dansen",
+      "Wanneer de muziek stopt moet je gelijk stil staan",
+      "Wie beweegt als de muziek uitstaat is af"
+    ],
+    "duration": "5",
+    "seconds": 300,
+    "difficulty": "makkelijk",
+    "points": 3,
+    "location": "klaslokaal",
+    "icon": "🎵"
+  },
+  {
+    "id": 2,
+    "name": "Spiegelen",
+    "category": "1-2",
+    "steps": [
+      "Je kiest een maatje en gaat ertegenover staan",
+      "1 iemand begint met bewegingen maken en de ander probeert dit zo goed mogelijk na te doen",
+      "Wissel halverwege van rol"
+    ],
+    "duration": "5",
+    "seconds": 300,
+    "difficulty": "makkelijk",
+    "points": 3,
+    "location": "klaslokaal",
+    "icon": "🪞"
+  },
+  {
+    "id": 3,
+    "name": "Dieren tikkertje",
+    "category": "1-2",
+    "steps": [
+      "Één kind is de tikker",
+      "De andere kinderen bewegen als dieren",
+      "Als je getikt wordt is de ander de tikker"
+    ],
+    "duration": "15",
+    "seconds": 900,
+    "difficulty": "gemiddeld",
+    "points": 5,
+    "location": "schoolplein",
+    "icon": "🐯"
+  },
+  {
+    "id": 4,
+    "name": "Mikken maar!",
+    "category": "1-2",
+    "steps": [
+      "Maak 2 teams",
+      "Leg hoepels of emmers neer",
+      "De kinderen proberen met pittenzakjes erin te gooien",
+      "Welk team na 5 min de meeste pittenzakjes erin hebben, hebben gewonnen"
+    ],
+    "duration": "15",
+    "seconds": 900,
+    "difficulty": "moeilijk",
+    "points": 8,
+    "location": "gymzaal",
+    "icon": "🎯"
+  },
+  {
+    "id": 5,
+    "name": "Simon zegt",
+    "category": "1-2",
+    "steps": [
+      "Kinderen gaan staan en luisteren naar juf of meester",
+      "De juf of meester geeft een opdracht ‘simon zegt: spring 2x’",
+      "Kinderen voeren de opdracht uit",
+      "Zegt de juf iets zonder ‘simon zegt’ dan moeten de kinderen stil blijven staan",
+      "Wie dan beweegt, is af"
+    ],
+    "duration": "10",
+    "seconds": 600,
+    "difficulty": "makkelijk",
+    "points": 3,
+    "location": "klaslokaal",
+    "icon": "🙌"
+  },
+  {
+    "id": 6,
+    "name": "Levend museum",
+    "category": "1-2",
+    "steps": [
+      "Je kiest een leerling uit als bewaker",
+      "De leerlingen gaan in een positie staan",
+      "Als de bewaker niet kijkt gaan de leerlingen in een andere positie staan",
+      "Ziet de bewaker je dan ben je af"
+    ],
+    "duration": "10",
+    "seconds": 600,
+    "difficulty": "makkelijk",
+    "points": 3,
+    "location": "klaslokaal",
+    "icon": "🗿"
+  },
+  {
+    "id": 7,
+    "name": "Moordenaartje",
+    "category": "3-5",
+    "steps": [
+      "Laat één kind even de klas uit gaan.",
+      "Wijs in het geheim één moordenaar aan.",
+      "Laat het kind terugkomen en in het midden van de kring staan.",
+      "De moordenaar knipoogt naar andere kinderen. Wie een knipoog krijgt, valt zogenaamd dood.",
+      "Kan het kind ontdekken wie de moordenaar is?"
+    ],
+    "duration": "10",
+    "seconds": 600,
+    "difficulty": "makkelijk",
+    "points": 3,
+    "location": "klaslokaal of schoolplein",
+    "icon": "🕵️"
+  },
+  {
+    "id": 8,
+    "name": "Hoepelrace",
+    "category": "3-5",
+    "steps": [
+      "Verdeel de klas in twee teams: één links en één rechts. Leg tussen de teams een rij van 10 hoepels met in de verste hoepel twee gekleurde pionnen.",
+      "De eerste speler rent naar de hoepels en schuift de eigen pion één hoepel richting de start.",
+      "De speler rent terug, tikt de volgende aan en die verplaatst de pion weer één hoepel.",
+      "Dit gaat door totdat de pion bij de start is. Daarna moet hij op dezelfde manier weer hoepel voor hoepel terug naar de verste hoepel.",
+      "Het team dat als eerste de pion terug in de verste hoepel heeft, wint!"
+    ],
+    "duration": "10",
+    "seconds": 600,
+    "difficulty": "gemiddeld",
+    "points": 5,
+    "location": "schoolplein of gymzaal",
+    "icon": "⭕"
+  },
+  {
+    "id": 9,
+    "name": "Wissel van plek!",
+    "category": "3-5",
+    "steps": [
+      "Iedereen staat in een kring, behalve één kind.",
+      "Dit kind staat in het midden en roept bijvoorbeeld: \"Wissel van plek als je witte schoenen hebt!\"",
+      "Iedereen die aan die beschrijving voldoet, moet een andere plek zoeken.",
+      "Het kind in het midden probeert ook een plek te bemachtigen.",
+      "Wie geen plek heeft, staat in het midden."
+    ],
+    "duration": "5/10",
+    "seconds": 600,
+    "difficulty": "gemiddeld",
+    "points": 5,
+    "location": "klas of schoolplein",
+    "icon": "🔄"
+  },
+  {
+    "id": 10,
+    "name": "Overkant is veilig",
+    "category": "3-5",
+    "steps": [
+      "Eén kind staat in het midden en is de tikker.",
+      "De rest staat aan één kant van de ruimte.",
+      "De tikker roept: \"Oversteken!\"",
+      "Iedereen probeert naar de andere kant te rennen zonder getikt te worden.",
+      "Wie getikt wordt, helpt de tikker bij de volgende ronde."
+    ],
+    "duration": "10",
+    "seconds": 600,
+    "difficulty": "moeilijk",
+    "points": 8,
+    "location": "gymzaal of buiten",
+    "icon": "🏃"
+  },
+  {
+    "id": 11,
+    "name": "Levend memory",
+    "category": "3-5",
+    "steps": [
+      "Twee leerlingen gaan even op de gang staan.",
+      "De rest van de klas zoekt een tweetal en verzint samen een originele beweging (bijvoorbeeld springen, springend klappen).",
+      "Iedereen gaat achter zijn eigen stoel staan.",
+      "De twee leerlingen komen terug en wijzen om de beurt twee klasgenoten aan.",
+      "De aangewezen leerlingen laten hun beweging zien. Hebben ze dezelfde beweging? Dan mogen ze allebei gaan zitten.",
+      "Welke van de 2 leerlingen de meeste setjes heeft, wint."
+    ],
+    "duration": "10/15",
+    "seconds": 900,
+    "difficulty": "gemiddeld",
+    "points": 5,
+    "location": "klaslokaal",
+    "icon": "🧠"
+  },
+  {
+    "id": 12,
+    "name": "Commando-chaos",
+    "category": "3-5",
+    "steps": [
+      "Iedereen gaat achter zijn eigen stoel staan.",
+      "Eén leerling is de spelleider en geeft verschillende commando's.",
+      "De klas voert een beweging alleen uit als de spelleider begint met 'De baas zegt...'.",
+      "De leerlingen blijven deze beweging herhalen totdat de spelleider een nieuw commando geeft dat ook begint met 'De baas zegt...'.",
+      "Geeft de spelleider een commando zonder 'De baas zegt...' ervoor? Dan mag niemand de beweging uitvoeren of veranderen.",
+      "De spelleider probeert de klas in de war te brengen door snel commando's af te wisselen."
+    ],
+    "duration": "5/10",
+    "seconds": 600,
+    "difficulty": "gemiddeld",
+    "points": 5,
+    "location": "klaslokaal",
+    "icon": "⚡"
+  },
+  {
+    "id": 13,
+    "name": "Last One Standing – Steen, Papier, Schaar",
+    "category": "6-8",
+    "steps": [
+      "Iedereen begint met 2 levens.",
+      "Zoek een tegenstander in de klas en speel steen, papier, schaar.",
+      "De verliezer verliest 1 leven. De winnaar behoudt zijn levens.",
+      "Na iedere ronde zoek je een nieuwe tegenstander.",
+      "Ben je beide levens kwijt? Dan lig je uit het spel.",
+      "Blijf spelen totdat de tijd om is (15 minuten timer) of er nog maar één speler over is.",
+      "De speler met de meeste levens over wint. Bij een gelijkspel spelen de overgebleven spelers een finale."
+    ],
+    "duration": "15",
+    "seconds": 900,
+    "difficulty": "gemiddeld",
+    "points": 5,
+    "location": "klaslokaal",
+    "icon": "✂️"
+  },
+  {
+    "id": 14,
+    "name": "De Bom",
+    "category": "6-8",
+    "steps": [
+      "Eén leerling staat voor de klas met zijn rug naar de rest van de klas toe.",
+      "De rest van de leerlingen geeft zo snel mogelijk een pittenzak aan elkaar door.",
+      "De pittenzak moet steeds verder door de klas worden doorgegeven. Leerlingen mogen dus ook naar de andere kant van het klaslokaal rennen om de pittenzak door te geven.",
+      "De leerling voor de klas roept op een willekeurig moment: 'STOP!'",
+      "Heeft een leerling op dat moment de pittenzak in zijn handen of op zijn tafel liggen? Dan is diegene af en gaat zitten.",
+      "Het spel gaat door totdat er één leerling overblijft. Deze leerling is de winnaar!"
+    ],
+    "duration": "20",
+    "seconds": 1200,
+    "difficulty": "moeilijk",
+    "points": 8,
+    "location": "klaslokaal",
+    "icon": "💣"
+  },
+  {
+    "id": 15,
+    "name": "De ballenroof",
+    "category": "6-8",
+    "steps": [
+      "Maak 2 teams en leg in het midden van de zaal een aantal ballen",
+      "Het ene team is de tikker en het andere team probeert zo veel mogelijk ballen te verzamelen",
+      "Je mag maar 1 bal tegelijk meenemen, als de tikker je tikt moet je de bal terugleggen en terugrennen naar de achterlijn en daar 5 jumping jacks doen.",
+      "Als de tikker je heeft getikt moet de tikker ook naar de achterlijn om 5 rondjes te draaien.",
+      "Na 3 minuten wissel je van tikker en renner.",
+      "Aan het einde kijk je welk team de meeste ballen verzameld heeft"
+    ],
+    "duration": "12",
+    "seconds": 720,
+    "difficulty": "moeilijk",
+    "points": 8,
+    "location": "gymlokaal",
+    "icon": "🏐"
+  },
+  {
+    "id": 16,
+    "name": "Dubbele reactierace",
+    "category": "6-8",
+    "steps": [
+      "Verdeel de klas in 4 teams. Twee teams staan tegenover elkaar en daarnaast staan nog twee teams tegenover elkaar.",
+      "De teams verdelen onderling de nummers (1, 2, 3, enz.).",
+      "Per wedstrijd is er één spelleider die de nummers omroept.",
+      "De spelleider roept bijvoorbeeld nummer 3. Van beide teams sprint nummer 3 zo snel mogelijk naar de pion in het midden.",
+      "Wie als eerste de pion pakt, verdient een punt voor het team.",
+      "De spelleider legt de pion terug en roept een nieuw nummer.",
+      "Je kunt na elke wedstrijd ook wisselen, dat andere teams tegen elkaar gaan."
+    ],
+    "duration": "10/15",
+    "seconds": 900,
+    "difficulty": "moeilijk",
+    "points": 8,
+    "location": "gymzaal of schoolplein",
+    "icon": "🚀"
+  },
+  {
+    "id": 17,
+    "name": "Vierkantbal",
+    "category": "6-8",
+    "steps": [
+      "Maak een groot vierkant vak van ongeveer 15 meter.",
+      "Maak 2 teams en geef aan een van de teams een bal.",
+      "Er mag niet worden gelopen met de bal.",
+      "Als iemand de bal vangt op een hoekpunt verdienen ze een punt.",
+      "Er moet nu gescoord worden op een ander hoekpunt.",
+      "Als er gescoord wordt houdt dit team de bal.",
+      "De bal komt alleen bij het andere team als die wordt onderschept."
+    ],
+    "duration": "5/10",
+    "seconds": 600,
+    "difficulty": "gemiddeld",
+    "points": 5,
+    "location": "gymzaal of schoolplein",
+    "icon": "🔷"
+  },
+  {
+    "id": 18,
+    "name": "Verover de Vlag",
+    "category": "6-8",
+    "steps": [
+      "Verdeel de klas in twee teams. Elk team heeft een eigen helft van het schoolplein en een vlag (bijvoorbeeld een pion/handoek).",
+      "Zet de vlag achter in het vak van ieder team.",
+      "Probeer de vlag van het andere team te pakken en mee terug te nemen naar je eigen helft.",
+      "Word je getikt op de helft van de tegenstander? Dan moet je terug naar je eigen helft voordat je opnieuw mag proberen.",
+      "Het team dat als eerste de vlag van de tegenstander verovert, wint."
+    ],
+    "duration": "20",
+    "seconds": 1200,
+    "difficulty": "moeilijk",
+    "points": 8,
+    "location": "schoolplein",
+    "icon": "🚩"
+  }
+]
