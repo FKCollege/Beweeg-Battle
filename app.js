@@ -46,8 +46,19 @@ async function actTimer(action){const buttons=[...dialog.querySelectorAll('butto
  if(action==='finish'||action==='cancel'){dialog.close();await loadData();classPage();}
  }catch(e){notice(e.message);}finally{buttons.forEach(b=>b.disabled=false);tick();clockHandle=setInterval(tick,200);}}
 dialog.addEventListener('close',()=>clearInterval(clockHandle));
-async function render(){clearInterval(clockHandle);if(dialog.open)dialog.close();nav();const route=location.hash.slice(1)||'home';try{if(['class','ranking','setup'].includes(route)){if(!demo&&!session){location.hash='login';return;}await loadData();if(!data){setup();return;}if(route==='ranking')ranking();else classPage();}else if(route==='login'||route==='signup'){if(session||demo){location.hash='class';return;}authPage(route==='signup');}else home();}catch(e){app.innerHTML=`<section class="form-panel"><h1>Even geen verbinding</h1><p>${esc(e.message)}</p><button id="retry">Opnieuw proberen</button><p>Je punten blijven in de database bewaard.</p></section>`;$('#retry').onclick=render;}}
+async function render(){clearInterval(clockHandle);if(dialog.open)dialog.close();nav();const route=location.hash.slice(1)||'home';try{if(['class','ranking','setup'].includes(route)){if(!demo&&!session){location.hash='login';return;}await loadData();if(!data){setup();return;}if(route==='ranking')ranking();else classPage();}else if(route==='confirmed'){app.innerHTML='<section class="form-panel"><img src="logo.svg" alt="Beweeg Battle"><h1>Top! Je e-mailadres is bevestigd.</h1><p>Je kunt nu inloggen met je e-mailadres en je Beweeg Battle-wachtwoord.</p><a class="button" href="#login">Naar inloggen</a></section>';}else if(route==='confirmation-error'){app.innerHTML='<section class="form-panel"><img src="logo.svg" alt="Beweeg Battle"><h1>Deze link is niet meer geldig</h1><p>De bevestigingslink is verlopen of al gebruikt. Heb je je e-mailadres al bevestigd? Probeer dan in te loggen.</p><a class="button" href="#login">Naar inloggen</a></section>';}else if(route==='login'||route==='signup'){if(session||demo){location.hash='class';return;}authPage(route==='signup');}else home();}catch(e){app.innerHTML=`<section class="form-panel"><h1>Even geen verbinding</h1><p>${esc(e.message)}</p><button id="retry">Opnieuw proberen</button><p>Je punten blijven in de database bewaard.</p></section>`;$('#retry').onclick=render;}}
 window.addEventListener('hashchange',render);
-// Bij e-mailbevestiging levert Supabase een fragment met een tijdelijke sessie.
-if(location.hash.includes('access_token=')){const p=new URLSearchParams(location.hash.slice(1));saveSession({access_token:p.get('access_token'),refresh_token:p.get('refresh_token'),expires_at:Date.now()/1000+Number(p.get('expires_in')||3600)});history.replaceState(null,'',location.pathname+'#class');}
+// Een succesvolle aanmeldbevestiging krijgt een eigen scherm zonder automatische login.
+const callbackParams=new URLSearchParams(location.hash.slice(1));
+if(callbackParams.has('error')||callbackParams.has('error_code')){
+ history.replaceState(null,'',location.pathname+'#confirmation-error');
+}else if(callbackParams.has('access_token')){
+ if(callbackParams.get('type')==='signup'){
+  saveSession(null);demo=false;sessionStorage.removeItem('bb-demo');data=null;round=null;
+  history.replaceState(null,'',location.pathname+'#confirmed');
+ }else{
+  saveSession({access_token:callbackParams.get('access_token'),refresh_token:callbackParams.get('refresh_token'),expires_at:Date.now()/1000+Number(callbackParams.get('expires_in')||3600)});
+  history.replaceState(null,'',location.pathname+'#class');
+ }
+}
 await render();
